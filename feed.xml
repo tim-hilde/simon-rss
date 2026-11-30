@@ -8,6 +8,14 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 29. November 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;# Zusammenfassung der Blog-Posts von Simon Willison (29.11.2026)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI &amp; LLMs – Softwareentwicklung und Coding-Agenten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon Willison erschien in der zweiten Folge von Lenny&#x27;s Podcast und diskutierte, wie sich Softwareentwicklung durch die weit verbreitete Nutzung von Coding-Agenten in den letzten zwölf Monaten verändert hat. Er argumentierte, dass nicht das Schreiben von Code selbst verschwindet, sondern nur die manuelle Tätigkeit des Tippens – während tiefere technische Fähigkeiten wie Verständnis für Trade-offs, Sicherheit und Performance an Bedeutung gewinnen. Die Episode behandelte zahlreiche Themen von AI-Hype über Prompt-Injection-Sicherheit bis hin zu Vorhersagen für 2027, etwa dass 50% der Ingenieure bereits 95% ihres Codes mit KI-Hilfe schreiben.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools – sqlite-utils Wartungsupdate&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon veröffentlichte Version 4.2.2 von sqlite-utils, einem Python-CLI-Tool zur Manipulation von SQLite-Datenbanken. Dieses umfangreiche Bugfix-Release enthielt Beiträge von zehn verschiedenen Entwicklern und verbessert damit die Stabilität und Funktionalität des beliebten Utilities.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (2 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/29/lennys-podcast/&quot;&gt;Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/29/sqlite-utils/&quot;&gt;sqlite-utils 4.2.2&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 28. November 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-11-28</guid>
@@ -250,13 +258,6 @@
     <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
     <description>&lt;p&gt;&lt;strong&gt;Sicherheit &amp; WebSicherheitslücken&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon berichtete über eine schwerwiegende Sicherheitslücke in ChatGPTs Implementierung des Artifacts-Patterns (auch &quot;HTML previews&quot; genannt), die von Parameter Labs entdeckt wurde. Die Exploit-Kette war komplex: Sie nutzte die MathLive JavaScript-Bibliothek, die eine virtuelle Tastatur über postMessage() zwischen iframes kommunizieren konnte, um über innerHTML benutzerdefinierte HTML in die Parent-Seite einzuschleusen. Dadurch konnten Angreifer neue iframes ohne Sandbox-Beschränkungen einfügen und schließlich über das YouTube-oEmbed-Endpoint JavaScript ausführen, um auf private Benutzerdaten zuzugreifen. Die Folge war besonders kritisch: Ein Share-Link konnte die private Daten von anderen angemeldeten Nutzern exfiltrieren oder Aktionen in deren Namen durchführen. OpenAI schloss das Loch und zahlte allerdings nur 5.000 Dollar Bounty – eine Summe, die Simon für eine Sicherheitslücke dieser Schwere als zu niedrig bewertete.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Datasette &amp; Open-Source-Releases&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon veröffentlichte die Version 0.1a9 des datasette-llm Plugins, ein LLM-Integrations-Plugin für andere Plugins. Die neue Version bietet eine kleine, aber praktische Verbesserung: Sie übernimmt automatisch das Standard-Modell von LLM, sodass man Datasette Agent ohne explizite Konfiguration starten kann. Dies vereinfacht die Nutzung erheblich – man kann jetzt einfach `uvx --with datasette-agent datasette content.db --internal internal.db` ausführen, ohne das Default-Modell manuell setzen zu müssen. Simon deutete auch an, dass größere Updates für Datasette Agent in Planung sind.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (2 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/&quot;&gt;How We Took Over ChatGPT Accounts&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Oct/31/datasette-llm/&quot;&gt;datasette-llm 0.1a9&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 30. October 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-10-30</guid>
-    <pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;AI &amp; LLMs: Kreative Anwendungen&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Drew Breunig hat ein funktionierendes NES-6502-CPU-Emulator direkt in die Gewichte von Qwen3.5-4B integriert – inspiriert durch Divyansh Agrewals „qwenputer&quot;-Projekt. Das Ergebnis ist beeindruckend: Man kann nun NES-ROMs wie Super Mario Bros. (wenn auch sehr langsam) direkt im Sprachmodell ausführen. Die Prompts für Claude Opus 5.5, die Breunig verwendete, zeigen einen iterativen Ansatz: Erst wurde das System erkundet, dann eine praktische Implementierung angestrebt, mit dem Ziel, dass das Modell die Gewichte und eine CLI zum Ausführen von ROMs bereitstellt. Bemerkenswert ist, dass das System auf historische Conformance-Tests für den NES-CPU zurückgriff, die Christopher Pow vor 15 Jahren veröffentlicht hatte.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Oct/30/nesformer/&quot;&gt;dbreunig/nesformer&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
