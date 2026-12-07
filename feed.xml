@@ -8,6 +8,13 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 06. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon stellte am 6. Dezember Datasette Apps vor, eine neue Möglichkeit, benutzerdefinierte HTML+JavaScript-Anwendungen direkt in Datasette zu erstellen. Diese Apps laufen in einer Sandbox-Umgebung, die ihnen kontrollierten Zugriff auf Datenbankabfragen ermöglicht. In einer Video-Demo zeigte Simon die praktische Anwendung durch den Bau eines Custom-Dashboards für iNaturalist-Pelikandaten, und weitere Details sind in der datasette-apps README-Dokumentation verfügbar.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/6/datasette-apps/&quot;&gt;Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 05. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-05</guid>
@@ -252,14 +259,6 @@
     <guid isPermaLink="false">simon-digest-2026-11-06</guid>
     <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
     <description>&lt;p&gt;&lt;strong&gt;AI &amp; LLMs – Kritik an mangelnder Produktqualität&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon zitiert Nilay Patel von The Verge, der eine vernichtende Kritik am aktuellen Zustand der KI-Industrie übt. Patel argumentiert, dass die Produkte – einschließlich AI Overviews und deepfake-generierte Inhalte – nicht gut genug sind, um ihre hohen Kosten zu rechtfertigen. Er weist darauf hin, dass große Technologieunternehmen mehr Geld für diese Produkte ausgeben, als sie verdienen, und dass selbst &quot;Agenten&quot; noch nicht so funktionieren, wie erhofft. Patel verbindet die mangelnde Produktqualität mit einer kritischen Analyse der politischen Einflussnahme: CEOs nutzen ihre Nähe zur Regierung, um diese teuren KI-Initiativen durchzusetzen, ohne dass sie echte Vorteile für die Verbraucher bieten. Seiner Ansicht nach wird die KI-Industrie erst aus dieser Krise herauskommen, wenn die Produkte selbstevident besser werden – ohne dass Werbekampagnen nötig sind, um Menschen von ihrem Nutzen zu überzeugen.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/6/nilay-patel/&quot;&gt;Quoting Nilay Patel&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 05. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-05</guid>
-    <pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;I don&#x27;t have access to Simon Willison&#x27;s actual blog posts from 2026-11-05. That date is in the future relative to my knowledge cutoff in April 2024, so I cannot provide a summary of posts from that date.&lt;/p&gt;&lt;p&gt;However, I can see that you&#x27;ve provided one sample post titled &quot;Quoting Paul Ford&quot; with tags related to browsers, Paul Ford, and web development. If you&#x27;d like, I can:&lt;/p&gt;&lt;p&gt;1. Summarize just this single post in German
-2. Wait for you to provide additional posts from that date so I can group them by topic&lt;/p&gt;&lt;p&gt;Based on the one post provided, here&#x27;s what I could write:&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Web-Entwicklung &amp; Browser&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon zitiert Paul Ford mit der Aussage, dass der Web-Browser äußerst mächtige Software für Anwendungen ist und die Kosten für den Zugang zu dieser Macht scheinbar täglich sinken. Das Zitat unterstreicht die wachsende Bedeutung und Zugänglichkeit von Browser-basierten Technologien für die moderne Webentwicklung.&lt;/p&gt;&lt;p&gt;Would you like to provide additional posts from that date, or would you like me to proceed differently?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/5/paul-ford/&quot;&gt;Quoting Paul Ford&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
