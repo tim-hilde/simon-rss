@@ -8,6 +8,16 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 08. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;# Datasette &amp; Tools&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Datasette JSON API und Release 0.65.7&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon stellte die Datasette 1.0 Alpha JSON API vor, die sowohl Daten auslesen als auch modifizieren ermöglicht. Die Modifikationen erfordern API-Keys, und er demonstrierte die neue Schnittstelle zum Erstellen von API-Keys mit granularen Berechtigungen. Parallel dazu wurde Datasette 0.65.7 veröffentlicht, das einen Bug bei POST-Anfragen zu Non-Write-Canned-Queries behebt.&lt;/p&gt;&lt;p&gt;# AI &amp; LLMs&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Earshot: Speech-to-Text im Browser&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Robert Wittams nutzte Claude Opus 5.5, um das Cohere Transcript 2 Nano Modell zu ONNX zu portieren und auf 4-Bit-Quantisierung zu reduzieren – von 933 MB auf etwa 290 MB. Das ermöglichte es, das Modell erfolgreich im WebAssembly-Browser umzusetzen, wie die Hugging Face Spaces Demo zeigt, die Echtzeit-Transkription sogar auf dem iPhone in Mobile Safari ermöglichte.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Anthropic aktualisiert Nutzungsrichtlinien für Kryptographie&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Anthropic kündigte neue Sicherheitsmaßnahmen an und verbietet ab sofort die Nutzung von Claude zur Entwicklung neuer oder verbesserter Methoden zum Brechen etablierter Kryptographie-Systeme. Die Richtlinie soll Risiken in der Cybersicherheit reduzieren und ethische KI-Nutzung fördern.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (4 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/8/the-datasette-json-api/&quot;&gt;The Datasette JSON API (Datasette Advent Day 8)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/8/earshot/&quot;&gt;Earshot: speech to text that stays on your device&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/8/anthropic/&quot;&gt;Quoting Anthropic&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/8/datasette/&quot;&gt;datasette 0.65.7&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 07. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-07</guid>
@@ -255,13 +265,6 @@
     <guid isPermaLink="false">simon-digest-2026-11-08</guid>
     <pubDate>Sun, 08 Nov 2026 12:00:00 +0000</pubDate>
     <description>&lt;p&gt;&lt;strong&gt;SQLite &amp; Datenbank-Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon Willison hat eine umfassende Studie zur Implementierung einer `parse_number()`-Funktion als SQLite-Erweiterung durchgeführt und dabei C und Rust verglichen. Die optimierte C-Implementierung erreichte mit 16–19 Nanosekunden pro Zeile die beste Performance — etwa doppelt so schnell wie die Rust-Versionen und deutlich schneller als SQL `replace()`. Durch die Implementierung von &quot;Clinger&#x27;s fast path&quot; in C konnte Simon die Performance weiter optimieren, während die Rust-Erweiterungen zwar kompakt waren (298–321 KB), aber größer als die nur 14 KB große C-Version. Die Untersuchung umfasste Tests mit 8 Millionen Fuzz-Checks und wurde als detaillierter Research-Report in Simons simonw/research-Repository dokumentiert.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;KI-assistierte Entwicklung&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon nutzte Claude (Opus 5.5) als Sparringspartner für diese gesamte Entwicklung — von der initialen Ideenfindung beim Spaziergang mit dem Hund über die iterative Performance-Optimierung bis zur Erstellung des finalen Research-Reports. Das Experiment zeigt praktisch, wie LLMs bei der Erkundung technischer Trade-offs und der Optimierung von Low-Level-Code helfen können, indem sie schnell verschiedene Implementierungsansätze generieren und testen.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/&quot;&gt;parse_number() as a SQLite extension: C vs Rust&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 07. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-07</guid>
-    <pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon beschäftigte sich mit einem Problem in Datasette (#3046), bei dem Firefox automatisch HTTP-Prefetch-Anfragen für die nächste Seite von Tabellenergebnissen auslöste. Das Problem entstand durch `link: rel=next` HTTP-Header, die Datasette bei HTML-Seiten sendet, was zu unnötigen Datentransfers und Server-Last führte. Simon entdeckte dabei ein faszinierendes Detail: Firefox hat seit 24 Jahren ein offenes Issue zu diesem Verhalten, und einer der frühen Kommentare verwies auf seinen eigenen Blog-Post von 2002, in dem er bereits über diese Funktion kritisiert hatte – eine Kritik, die er selbst völlig vergessen hatte.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/7/link-rel-next/&quot;&gt;datasette #3046: Don&#x27;t serve link: rel=next HTTP headers to Firefox for HTML pages&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
