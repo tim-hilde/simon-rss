@@ -8,6 +8,17 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 09. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;# Zusammenfassung von Simon Willisons Blog-Posts vom 9. Dezember 2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI &amp; LLMs mit Datasette&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon stellte das neue Plugin `datasette-llama-server` vor, das es ermöglicht, lokale LLMs wie Qwen 3.5 4B und Qwen 4 35B-A3B direkt in Datasette auszuführen. Das Plugin nutzt llama-server von llama.cpp, um Modelle mit einer OpenAI-kompatiblen API bereitzustellen und ermöglicht es Benutzern, Daten zu analysieren, Fragen zu beantworten und sogar Custom Dashboards mit Datasette Apps zu erstellen. Da die Modelle lokal laufen, funktioniert alles vollständig offline nach der initialen Installation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Open-Source-Releases&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Neben `datasette-llama-server` veröffentlichte Simon auch `datasette-llama-server-mac 1.1.1a0`, das llama-server speziell für Apple Silicon verpackt, sowie die neue Alpha-Version `Datasette 1.0a48`. Diese Datasette-Version bringt umfangreiche Verbesserungen mit sich: ein neues Tabellenfilter-Formular mit Autocomplete für Fremdschlüssel, eine verbesserte UI für API-Token-Verwaltung, Drag-and-Drop für CSV/TSV/JSON-Datei-Importe und neue CORS-Konfigurationsoptionen.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;SQLite &amp; Dezentrales Datensharing&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Alex Garcia stellte `dbshare.town` vor, eine Plattform zum Sharing von SQLite-Datenbanken über Blueskyś AT Protocol. Die Lösung speichert Datenbanken dezentralisiert auf persönlichen Daten-Servern (PDS) statt auf zentralen Servern, wodurch Hostinganbieter keine Verantwortung für Inhaltsmoderation tragen müssen. Benutzer können öffentliche oder private Datenbanken über CORS direkt mit Datasette Lite öffnen, ohne dass ein zentraler Service als Speicher fungiert.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (5 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/9/running-local-llms/&quot;&gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/&quot;&gt;datasette-llama-server-mac 1.1.1a0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/9/datasette-llama-server/&quot;&gt;datasette-llama-server 0.1a0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/9/datasette/&quot;&gt;datasette 1.0a48&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/9/dbshare-town/&quot;&gt;dbshare.town publishes SQLite databases via AT Protocol and Bluesky&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 08. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-08</guid>
@@ -258,13 +269,6 @@
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/9/mysterious-beeps/&quot;&gt;Locating the source of a mysterious beep with Claude&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/9/hn-50421091/&quot;&gt;The Web Is More Than Enough, by Paul Ford&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/9/details-summary/&quot;&gt;Hide your slop PR descriptions behind &lt;details&gt;&lt;summary&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 08. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-08</guid>
-    <pubDate>Sun, 08 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;SQLite &amp; Datenbank-Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon Willison hat eine umfassende Studie zur Implementierung einer `parse_number()`-Funktion als SQLite-Erweiterung durchgeführt und dabei C und Rust verglichen. Die optimierte C-Implementierung erreichte mit 16–19 Nanosekunden pro Zeile die beste Performance — etwa doppelt so schnell wie die Rust-Versionen und deutlich schneller als SQL `replace()`. Durch die Implementierung von &quot;Clinger&#x27;s fast path&quot; in C konnte Simon die Performance weiter optimieren, während die Rust-Erweiterungen zwar kompakt waren (298–321 KB), aber größer als die nur 14 KB große C-Version. Die Untersuchung umfasste Tests mit 8 Millionen Fuzz-Checks und wurde als detaillierter Research-Report in Simons simonw/research-Repository dokumentiert.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;KI-assistierte Entwicklung&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon nutzte Claude (Opus 5.5) als Sparringspartner für diese gesamte Entwicklung — von der initialen Ideenfindung beim Spaziergang mit dem Hund über die iterative Performance-Optimierung bis zur Erstellung des finalen Research-Reports. Das Experiment zeigt praktisch, wie LLMs bei der Erkundung technischer Trade-offs und der Optimierung von Low-Level-Code helfen können, indem sie schnell verschiedene Implementierungsansätze generieren und testen.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/&quot;&gt;parse_number() as a SQLite extension: C vs Rust&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
