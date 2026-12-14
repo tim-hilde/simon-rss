@@ -8,6 +8,14 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 13. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;# Zusammenfassung von Simon Willisons Blog-Posts vom 13. Dezember 2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Datasette &amp; Open-Source Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon hat der shot-scraper CLI ein neues `video`-Kommando hinzugefügt, das es ermöglicht, Videosequenzen von Webseiten aufzunehmen. Das Tool verwendet ein YAML-Format zur Beschreibung von Aktionsfolgen und ist speziell dafür konzipiert, dass KI-Agenten damit arbeiten können, nachdem sie die Hilfe-Dokumentation gelesen haben. Dies ist Teil der Datasette Advent-Serie und zeigt Simons Fokus auf Automatisierung und Agent-freundliche Schnittstellen.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI &amp; Generative Modelle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;OpenAIs neues GPT-6.3 Astra hat beeindruckende Fähigkeiten in der Video- und 3D-Animation gezeigt, obwohl es erst 48 Stunden verfügbar war. Simon experimentierte mit dem Modell und beschrieb dessen Talent für &quot;AI-Slop&quot; – es erstellte eine absurde 30-Sekunden-Animation mit einem Pelikanen auf einem Fahrrad als Retter in einem überfluteten Dubai. Das Modell nutzte dafür sein image_gen Tool (wahrscheinlich ChatGPT Images 2.6) zur Erstellung von Referenzbildern und schrieb dann einen custom C++-Animation-Engine, was seine fortgeschrittenen Code-Generierungsfähigkeiten demonstriert.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (2 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/13/shot-scraper-video/&quot;&gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/13/astra-is-a-beast/&quot;&gt;GPT-6.3 Astra is a beast at video creation and 3D modeling&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 12. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-12</guid>
@@ -259,13 +267,6 @@
     <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
     <description>&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon veröffentlichte zwei verwandte Datasette-Plugins, die geografische Funktionalität verbessern. datasette-cluster-map 0.19, eines der ältesten und beliebtesten Datasette-Plugins, zeigt Karten für Daten mit Latitude/Longitude-Spalten an und funktioniert nun mit Datasette 1.0a42. Das Plugin demonstriert neue Funktionen wie die neu gestalteten Facetten und wird mit einem praktischen Beispiel einer Karte der Kraftwerke von Kaliforniens PG&amp;E vorgestellt. datasette-leaflet 0.3 wurde ebenfalls veröffentlicht und bietet die Leaflet-JavaScript-Bibliothek als zentrale Abhängigkeit für andere Datasette-Plugins. Das Plugin adressiert ein technisches Problem: OpenStreetMap verlangt einen Referrer-Header bei Tile-Anfragen, aber Datasette sendete zuvor `Referrer-Policy: no-referrer`, was gegen diese Policy verstieß. Die neue Version setzt nun die korrekte Referrer-Policy auf `strict-origin-when-cross-origin`, um den Host-Namen weiterzuleiten und dabei die volle Seiten-URL zu schützen.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (2 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/13/datasette-cluster-map/&quot;&gt;datasette-cluster-map 0.19&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/13/datasette-leaflet/&quot;&gt;datasette-leaflet 0.3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 12. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-12</guid>
-    <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;AI &amp; LLMs – Gemini 4 Familie und Preisgestaltung&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon berichtet über die Veröffentlichung von llm-gemini 0.37, einem LLM-Plugin für den Zugriff auf Googles Gemini-Modelle, anlässlich des Launches von Gemini 4 Hydrogen. Google hat mit Hydrogen das günstigste Modell der Gemini 4 Familie eingeführt, doch die Preisgestaltung ist verwirrend: Carbon und Argon kosten bis 30. November identisch ($2,00 Input, $10,00 Output), verdoppeln sich aber ab Dezember. Hydrogen bietet nur einen 25%-Rabatt und ist damit immer noch 15x teurer als Claude Haiku 5.5 oder GPT-6 Luna. Simon demonstriert die Unterschiede durch Pelikan-Bilder auf drei Effort-Leveln und zeigt, dass Hydrogens Qualität deutlich niedriger ausfällt – Google positioniert es dennoch als neues kostenloses Tier-Modell und Standard für AI-Features in Google Search sowie als schnelle Ausführungs-Engine für Multi-Model-Workflows.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/12/llm-gemini/&quot;&gt;llm-gemini 0.37&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
