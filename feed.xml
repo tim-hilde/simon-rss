@@ -8,6 +8,16 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 17. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;# Zusammenfassung von Simon Willisons Blog vom 17. Dezember 2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI &amp; LLMs mit Vibe-Coding&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon nutzte GPT-6.3 Astra und kreatives Prompting, um eine unterhaltsame geospatiale Frage zu beantworten: Würden die Brecon Beacons aus Wales in den Grand Canyon passen? Die Antwort ist ja – allerdings nur, wenn man die Berge vorher umdreht. Das Projekt zeigt Simons spielerischen Ansatz zum &quot;Vibe-Coding&quot; mit modernen Sprachmodellen und veranschaulicht die kreativen Möglichkeiten von KI-Werkzeugen jenseits klassischer Anwendungsfälle.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Datasette &amp; Datenbank-Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simons Datasette Advent Calendar präsentierte zwei wichtige Entwicklungen: Datasette Paper von Alex Garcia ermöglicht kollaboratives Markdown-Editing direkt in Datasette mit Live-Mehrautoren-Support und benutzerdefinierten Widgets. Zusätzlich veröffentlichte Simon die Version 0.2a0 von datasette-enrichments-re2, ein Plugin zur Datenbereinigung mit Googles re2-Bibliothek, das jetzt Hints für den Datasette Agent sowie eine Vorschau der erwarteten Änderungen bietet.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Open Source Releases &amp; WebAssembly&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon veröffentlichte re2-pyodide v1.1.20261208, eine WebAssembly-Kompilierung von Googles sicherer re2-Regex-Bibliothek für Pyodide. Dieses Projekt schließt eine Lücke in der Plattformunterstützung und ermöglicht es, re2 in browsergestützten Python-Umgebungen zu nutzen – mit der Hoffnung, dass Google bald eine offizielle Version bereitstellt, die Simons Implementierung überflüssig macht.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (4 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/&quot;&gt;UK mountains in the Grand Canyon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/17/datasette-paper/&quot;&gt;Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/&quot;&gt;datasette-enrichments-re2 0.2a0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/17/re2-pyodide/&quot;&gt;re2-pyodide v1.1.20261208&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 16. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-16</guid>
@@ -264,13 +274,6 @@
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/&quot;&gt;GPT‑6.2 Astra and GPT‑6.2 Sol&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/17/datasette-lite/&quot;&gt;Running the full server-side Datasette Python app in the browser with service workers and Pyodide&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/17/go-proverbs/&quot;&gt;Quoting Go Proverbs&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 16. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-16</guid>
-    <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;AI &amp; LLMs / Open Source Releases&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon veröffentlichte LLM 0.37.3, eine Bugfix-Version seines Kommandozeilen-Tools für Large Language Models. Die neue Version behebt ein Problem mit dem aktuellen Homebrew-Paket, das SQLite 3.54.1 mit sich brachte. Ein SQL-Verhalten in SQLite 3.54.1 änderte die JSON-Ausgabe von `json_object()` und `json_array()`-Funktionen, was LLMs Logging-Code brach – laut D. Richard Hipp war dies eigentlich eine berechtigte Bugfix gemäß Dokumentation. Simon dokumentiert den Workaround mit `json((select json_array(1)))` für betroffene Nutzer.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/16/llm/&quot;&gt;llm 0.37.3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
