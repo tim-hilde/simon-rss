@@ -8,6 +8,13 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 20. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon stellte die `datasette-lite` Web Component vor, die Datasette vollständig im Webbrowser mittels Pyodide und WebAssembly ausführt. Das neue npm-Paket macht Datasette Lite zu einer wiederverwendbaren Web Component, die einfach über npm installiert oder direkt von einem CDN geladen werden kann. Ein neues Konfigurationstool bietet eine Benutzeroberfläche zum Konfigurieren von Datasette Lite und generiert Copy-Paste-HTML-Code, den man in jede Anwendung einfügen kann, um Daten direkt von UNPKG anzuzeigen. Dies vereinfacht die Integration erheblich und macht das früher undokumentierte und komplizierte Verfahren der Selbst-Hosting-Lösung nun zugänglich.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/&quot;&gt;The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 19. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-19</guid>
@@ -269,13 +276,6 @@
     <description>&lt;p&gt;&lt;strong&gt;Mathematik &amp; Beweise durch KI&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon teilte zwei bemerkenswerte Ankündigungen zu Durchbrüchen bei der Riemann-Hypothese. Levent Alpöge arbeitete mit Claude zusammen und behauptet, einen Beweis der Riemann-Hypothese gefunden zu haben, der sich auch auf die verallgemeinerte und erweiterte Riemann-Hypothese erstreckt. Gleichzeitig berichtete Ravi Vakil über Alessandro Masuollos unabhängigen, rein menschlichen Beweis der verallgemeinerten Riemann-Hypothese, der von Brian Conrad monatelang überprüft wurde. Beide Entwicklungen zeigen unterschiedliche Ansätze zur Lösung dieser klassischen mathematischen Probleme.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;KI-Missbrauch &amp; Tokenbetrüger&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Claire Vo, die Gründerin der KI-Plattform ChatPRD für Produktmanager, beschrieb in einem YouTube-Video ein massives Problem mit Tokenbetrügern, die kostenlose Testversionen missbrauchen. Betrügerische Gruppen nutzten ChatPRD, um kostenlose KI-Nutzung zu bekommen oder Token weiterzuverkaufen und kommerzielle Dienste aufzubauen – beispielsweise um Roblox- und Fortnite-Maps zu erstellen. Die Betrüger verwendeten auffallend oft SVG-Bilder von Pelikanen auf Fahrrädern, vermutlich um die zugrundeliegenden Modelle zu identifizieren. Als Reaktion auf diesen massiven Missbrauch musste Vo ihre kostenlosen Testversionen vollständig einstellen.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (3 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/20/ravi-vakil/&quot;&gt;Quoting Ravi Vakil&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/20/levent-alpoge/&quot;&gt;Quoting Levent Alpöge&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/&quot;&gt;Token fraud is here and it’s BAD (YouTube)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 19. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-19</guid>
-    <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;Datenbanken &amp; Skalierung&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;PostgreSQL 19 wurde am 19. November 2026 veröffentlicht und bringt eine wichtige neue Funktion für verteilte Systeme mit sich: den WAIT FOR LSN-Befehl für &quot;Read-Your-Writes&quot;-Konsistenz. Diese Funktion ermöglicht es Anwendungen, auf Standby-Replikationen zu lesen und gleichzeitig sicherzustellen, dass sie ihre eigenen Schreibvorgänge vom Primary sehen können, bevor sie Abfragen ausführen. Simon illustriert dies anhand von Wikipedias langjähriger Implementierung gegen MySQL-Replikation, die ähnliche Konsistenzgarantien durch WAIT_FOR_EXECUTED_GTID_SET() oder SOURCE_POS_WAIT() bietet. Die Verzögerung der PostgreSQL 19-Veröffentlichung um zwei Monate war hauptsächlich auf die vielen KI-gemeldeten Sicherheitslücken zurückzuführen, die das PostgreSQL-Team adressieren musste, was dieses Release besonders wertvoll macht.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/19/postgresql-19/&quot;&gt;PostgreSQL 19 Released&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
