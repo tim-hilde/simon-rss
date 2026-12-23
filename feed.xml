@@ -8,6 +8,16 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 22. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon dokumentierte Alex Garcias Arbeit mit OpenTelemetry-Unterstützung in Datasette, um langsame SQL-Abfragen zu identifizieren und zu beheben. In einem Video-Tutorial wird gezeigt, wie man mit drei neu erstellten Plugins – datasette-otel-viewer, datasette-otel-otlp-exporter und datasette-otel-file-exporter – Traces lokal debuggt und an OTLP-Endpunkte sendet. Das Beispiel demonstriert die Optimierung einer Dashboard-Abfrage über 7 Millionen Flugdaten durch gezielte Index-Erstellung.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Open Source Releases&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mehrere Projekte erhielten Updates: datasette-export-database 0.3a3 behob eine kritische Sicherheitslücke, bei der manipulierte Dateinamen Code-Ausführung auslösen konnten – ein Bug, den Claude Opus 5.6 während der Integration entdeckte. llm-anthropic 0.32 fügte Unterstützung für die neuen Claude-Modelle claude-opus-5.6 und claude-sonnet-5.6 hinzu. asgi-gzip 0.4 synchronisierte die ASGI-Middleware mit Starlett&#x27;s neuester Implementierung und optimierte die Kompression großer Responses für Threads, mit Ausnahme der Pyodide-Plattform.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (4 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/22/opentelemetry-traces/&quot;&gt;Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/22/datasette-export-database/&quot;&gt;datasette-export-database 0.3a3&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/22/llm-anthropic/&quot;&gt;llm-anthropic 0.32&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/22/asgi-gzip/&quot;&gt;asgi-gzip 0.4&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 21. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-21</guid>
@@ -269,13 +279,6 @@
     <guid isPermaLink="false">simon-digest-2026-11-22</guid>
     <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
     <description>&lt;p&gt;&lt;strong&gt;Tools &amp; Web Design&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon Willison war frustriert über die inkonsistente Darstellung von HTML `&lt;select&gt;`-Elementen in verschiedenen Browsern und beschloss, dieses Problem anzugehen. Er bat Claude Fable 5.2, eine Seite zu erstellen, die alle möglichen Styling-Optionen für Select-Boxen demonstriert. Nach einigen Experimenten identifizierte er sein bevorzugtes CSS-Styling und testete es in mehreren Desktop- und Mobilbrowsern, um eine konsistente und ansprechende Lösung zu finden.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/22/select-styling/&quot;&gt;Select Styling Specimens&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 21. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-21</guid>
-    <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;&lt;strong&gt;AI &amp; LLMs&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Graham Dumpleton nutzt KI-gestützte Programmierung bei der Entwicklung von Muru, einem neuen Rust-Server für Python-Webanwendungen. In seinem Blogpost &quot;AI as a lifestyle choice&quot; beschreibt er, wie KI zwar viel oberflächliche Arbeit leistet, aber seine 20 Jahre Erfahrung mit mod_wsgi unverzichtbar sind, um zu entscheiden, was noch nicht gut genug ist. Er betont, dass er bereit ist, hart daran zu arbeiten, Muru zu polieren, bis es vertrauenswürdig ist – sowohl für ihn selbst als auch für andere Nutzer.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Open Source Releases&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Graham Dumpleton hat Muru als neuen AI-gestützten ASGI/WSGI-Server in Rust entwickelt und dokumentiert seine Arbeit dabei außergewöhnlich detailliert. In den letzten drei Wochen hat er eine umfangreiche Serie von 18+ Blogposts veröffentlicht, die alle Aspekte des Projekts abdecken – von Worker-Management über Kubernetes-Integration bis hin zu Scaling-Strategien und Tracing-Tools. Muru soll die beste Lösung für den Betrieb von Python-Webanwendungen sowohl in Entwicklung als auch in Produktion bieten und baut auf Dumpeltons zwei Jahrzehnten Erfahrung mit mod_wsgi auf.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/21/muru/&quot;&gt;Muru&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
