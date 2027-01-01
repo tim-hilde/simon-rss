@@ -8,6 +8,14 @@
     <atom:link href="" rel="self" type="application/rss+xml"/>
   
   <item>
+    <title>Simon Willison – 31. December 2026</title>
+    <link>https://simonwillison.net/</link>
+    <guid isPermaLink="false">simon-digest-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+    <description>&lt;p&gt;# Zusammenfassung von Simon Willisons Blog-Einträgen vom 31. Dezember 2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;KI &amp; Large Language Models&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon berichtet über zwei bedeutende Modell-Releases zum Jahresende: Grok 5 von SpaceX Super Intelligence und River-1-Base vom neuen Unternehmen River. Grok 5 ist ein 1,8 Billionen Parameter großes Transformer-Modell, das auf 100 Billionen Token trainiert wurde und laut internen Benchmarks alle öffentlich verfügbaren Modelle übertrifft – mit einem Artificial Analysis Score von 60, der 25 Punkte über Grok 4.7 liegt. River-1-Base wurde von einer kleinen Gruppe von 4 Personen (angeführt von Igor Babuschkin, ehemaliger xAI Co-Gründer) entwickelt und ist ein offenes 2,66 Billionen Parameter Modell mit 1 Million Context-Länge. Simon lobt die ungewöhnliche Transparenz beider Labs bezüglich Trainings-Compute, Power-Nutzung und Kosten – besonders beeindruckend sind die Details zu Grok 5&#x27;s Training auf 220.000 NVIDIA GPUs in 11 Tagen.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sandboxing &amp; WebAssembly-Technologie&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simons zweiter Post beschäftigt sich mit unkernel, einem Projekt von Pooya Parsa, das einen echten Linux-Kernel zu WebAssembly kompiliert und damit eine schnellere und effizientere Alternative zu älteren Emulations-Ansätzen wie v86 bietet. Das Projekt funktioniert sowohl im Browser als auch auf der Serverseite und bietet über unkernel-rs ein Rust- und Python-Package zur Ausführung von Linux 7.x Micro-VMs mit Wasmtime als WebAssembly-Engine. Simon interessiert sich besonders für das Potential von unkernel als robuste Sandbox für serverseitigen Code und zeigt ein praktisches Beispiel mit `uv run`, das direkt Linux-Befehle in einer Micro-VM ausführt.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (2 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/31/unkernel/&quot;&gt;unkernel&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/31/grok-5-river-1/&quot;&gt;Grok 5 and River-1-Base&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Simon Willison – 30. December 2026</title>
     <link>https://simonwillison.net/</link>
     <guid isPermaLink="false">simon-digest-2026-12-30</guid>
@@ -267,14 +275,6 @@
     <guid isPermaLink="false">simon-digest-2026-11-30</guid>
     <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
     <description>&lt;p&gt;&lt;strong&gt;AI &amp; LLMs / Tools&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon entwickelte ein spezielles Visualisierungs-Tool für seine Anthropic-Abonnement-Limits, da Claude Code die verfügbaren Kontingente nur in Prozentsätzen anzeigt. Das Tool berechnet seinen Fortschritt durch die Woche und vergleicht ihn mit seinem aktuellen Anthropic-Allowance-Status – am Beispiel des Posts war er am Montag um 14:30 Uhr bereits 72% seines wöchentlichen Limits aufgebraucht, obwohl die Limits erst mittwochs um 11 Uhr zurückgesetzt werden. Es handelt sich um ein praktisches Beispiel für Simons Herangehensweise, sehr spezifische, persönliche Probleme durch maßgeschneiderte Tools zu lösen.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (1 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/30/week-progress/&quot;&gt;Week Progress&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-  </item>
-  <item>
-    <title>Simon Willison – 29. November 2026</title>
-    <link>https://simonwillison.net/</link>
-    <guid isPermaLink="false">simon-digest-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
-    <description>&lt;p&gt;# Zusammenfassung der Blog-Posts von Simon Willison (29.11.2026)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;AI &amp; LLMs – Softwareentwicklung und Coding-Agenten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon Willison erschien in der zweiten Folge von Lenny&#x27;s Podcast und diskutierte, wie sich Softwareentwicklung durch die weit verbreitete Nutzung von Coding-Agenten in den letzten zwölf Monaten verändert hat. Er argumentierte, dass nicht das Schreiben von Code selbst verschwindet, sondern nur die manuelle Tätigkeit des Tippens – während tiefere technische Fähigkeiten wie Verständnis für Trade-offs, Sicherheit und Performance an Bedeutung gewinnen. Die Episode behandelte zahlreiche Themen von AI-Hype über Prompt-Injection-Sicherheit bis hin zu Vorhersagen für 2027, etwa dass 50% der Ingenieure bereits 95% ihres Codes mit KI-Hilfe schreiben.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Datasette &amp; Tools – sqlite-utils Wartungsupdate&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Simon veröffentlichte Version 4.2.2 von sqlite-utils, einem Python-CLI-Tool zur Manipulation von SQLite-Datenbanken. Dieses umfangreiche Bugfix-Release enthielt Beiträge von zehn verschiedenen Entwicklern und verbessert damit die Stabilität und Funktionalität des beliebten Utilities.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;Quellen (2 Posts):&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/29/lennys-podcast/&quot;&gt;Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Nov/29/sqlite-utils/&quot;&gt;sqlite-utils 4.2.2&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
   </item>
   </channel>
 </rss>
